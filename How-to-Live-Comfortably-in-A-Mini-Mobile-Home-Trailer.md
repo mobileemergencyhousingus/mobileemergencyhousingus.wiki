@@ -36,4 +36,4 @@ It is also very important to take care of your home. You should check the roof, 
 
 **Call to Action**
 
-Are you ready to try living in a space? You can find quality mini mobile homes that are made for comfort, efficiency and modern lifestyles. [**Contact us today**](https://mobileemergencyhousing.com/contact/) at [(888) 201-7999](tel:+18882017999) to learn more about the models we have and find the perfect home that fits your needs for your mini mobile home trailer.
+Are you ready to try living in a space? You can find quality mini mobile homes that are made for comfort, efficiency and modern lifestyles. [**Contact us today**](https://mobileemergencyhousing.com/contact/) at [**(888) 201-7999**](tel:+18882017999) to learn more about the models we have and find the perfect home that fits your needs for your mini mobile home trailer.
