@@ -8,7 +8,7 @@ Living in a space does not mean you have to give up comfort or convenience. A [*
 
 One of the things about a small home is that it helps you organise your things in a smart way. You should buy furniture that can be used for more than one thing, like beds with storage tables that can be folded up and ottomans that can store things. You can also use shelves that go up the wall and things that hang on the wall to keep your living area clean and tidy without taking up much floor space in your mini mobile home trailer.
 
-Using baskets to store things, hooks and space under your bed can also help you organise your things, making your home feel open and welcoming rather than cramped. This is especially important in a mobile home trailer where space is limited.
+Using baskets to store things, hooks and space under your bed can also help you organise your things, making your home feel open and welcoming rather than cramped. This is especially important in a [**mobile home trailer**](https://www.google.co.in/search?q=Mobile+Emergency+Housing+Corp.&ludocid=7649051234793829188&lpsid=CIHM0ogKENHh6ID52u7e7wE&source=sh/x/loc/post/m1/1&lsig=AB86z5XBr_MVCYSEa8qKzrRaOmUs&shem=epsd1,rimspwouoe&shndl=-1&kgs=0da7f9e0cd61b03b&utm_source=epsd1,rimspwouoe,sh/x/loc/post/m1/1) where space is limited.
 
 **Choose Comfortable Furniture**
 
