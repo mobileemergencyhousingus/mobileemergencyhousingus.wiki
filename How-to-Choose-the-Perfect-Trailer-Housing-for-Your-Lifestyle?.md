@@ -14,7 +14,7 @@ Your travel habits should guide your choice. I have spent nights in trailers. If
 
 **3. Explore Rental Options**
 
-Buying is not the way to experience life on the road. Renting lets you test layouts before you make a major commitment. I have tested trailers. A [Monthly Travel Trailer Rental](https://mobileemergencyhousing.com/) can be especially useful for vacations, temporary housing, seasonal travel or remote work. If you are unsure about your setup, a monthly travel trailer rental can give you valuable real‑world experience before you purchase.
+Buying is not the way to experience life on the road. Renting lets you test layouts before you make a major commitment. I have tested trailers. A [Monthly Travel Trailer Rental](https://mobileemergencyhousing.com/) can be especially useful for vacations, temporary housing, seasonal travel or remote work. If you are unsure about your setup, a monthly [**travel trailer rental**](https://www.google.co.in/search?q=Mobile+Emergency+Housing+Corp.&ludocid=7649051234793829188&lpsid=CIHM0ogKEMvPu_WD5paGCg&source=sh/x/loc/post/m1/1&lsig=AB86z5XBr_MVCYSEa8qKzrRaOmUs&shem=epsd1,rimspwouoe&shndl=-1&kgs=8ad9f15f1edb1baa&utm_source=epsd1,rimspwouoe,sh/x/loc/post/m1/1) can give you valuable real‑world experience before you purchase.
 
 **4. Check Essential Amenities**
 
