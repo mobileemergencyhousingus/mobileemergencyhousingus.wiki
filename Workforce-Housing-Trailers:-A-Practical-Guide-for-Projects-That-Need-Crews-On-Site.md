@@ -17,9 +17,13 @@ They are delivered to a site, set up and connected, then removed when the projec
 Demand for workforce accommodation comes from many directions:
 
 •	Construction companies building in remote or fast-growing areas.
+
 •	Energy and infrastructure projects, such as utility work or pipeline construction.
+
 •	Disaster response and recovery teams working in areas where housing has been damaged.
+
 •	Field personnel who travel between job sites.
+
 •	Seasonal operations that need temporary staff for a defined period.
 
 In each case, the goal is the same: provide safe, comfortable accommodation close to where the work happens.
@@ -28,19 +32,19 @@ In each case, the goal is the same: provide safe, comfortable accommodation clos
 
 Workforce trailers come in a range of configurations, and choosing the right one depends on crew size and privacy needs. [**Mobile Emergency Housing Corp**](https://mobileemergencyhousing.com/), which provides temporary housing nationwide, lists several workforce options on its website:
 
-*** Five-Suite Units**
+* ** Five-Suite Units**
 
 Each of the five suites includes a twin XL bed, a private bathroom, a shower and a water heater. This layout suits crews where privacy matters, such as supervisors or longer assignments.
 
-*** Ten-Room Bunk Trailers**
+* ** Ten-Room Bunk Trailers**
 
 Bunk-style layouts make efficient use of space for larger crews.
 
-*** Twelve-Person Sleepers**
+* ** Twelve-Person Sleepers**
 
 The company describes an 11 by 36-foot unit with two bunkrooms and a central restroom.
 
-*** Sixteen-Bunk Units**
+* ** Sixteen-Bunk Units**
 
 A 40 foot by 8 foot 4-inch unit with sixteen bunks and central restrooms, designed for maximum capacity.
 
@@ -61,10 +65,15 @@ Many projects use a combination, with bunk units for general crews and private u
 Arranging workforce rental housing involves more than ordering units. A structured plan helps avoid delays:
 
 1.	**Estimate Headcount and Duration:** Know how many people need beds and for how long, including any peaks.
+
 2.	**Assess The Site:** Confirm there is level, accessible ground for delivery and placement.
+
 3.	**Plan Utilities:** Determine how power, water and waste will be handled.
+
 4.	**Check Local Requirements:** Permits and codes vary by location.
+
 5.	**Decide On Layouts:** Match bunk and private units to crew composition.
+
 6.	**Build in Flexibility:** Projects change, so ask whether units can be added or removed.
 
 The company states that it handles the permits needed to meet local codes, and it lists rental periods from three months to 24 months or longer. For many companies, that kind of support makes workforce rental housing far simpler to arrange.
@@ -74,10 +83,15 @@ The company states that it handles the permits needed to meet local codes, and i
 Even the best trailer needs the right site. Before delivery, consider:
 
 •	Access routes wide and firm enough for delivery vehicles.
+
 •	Level ground or a plan for leveling units.
+
 •	Distance to utilities and how connections will be made.
+
 •	Drainage, so units are not sitting in standing water after rain.
+
 •	Lighting and walkways for safe movement at night.
+
 •	Parking for crew vehicles near the accommodation.
 
 **Comfort, Safety and Rules**
@@ -95,8 +109,11 @@ When comparing quotes, look beyond the headline rental price. Ask what is includ
 Compared with booking hotel rooms, on-site workforce housing can offer:
 
 •	Shorter commutes, giving crews more rest time.
+
 •	Easier coordination, as everyone is in one place.
+
 •	Availability in remote areas where hotels are scarce.
+
 •	Predictable arrangements for the length of the project.
 
 **Questions to Ask a Provider**
@@ -104,9 +121,13 @@ Compared with booking hotel rooms, on-site workforce housing can offer:
 Before signing an agreement, ask:
 
 •	What layouts are available, and what does each include?
+
 •	How quickly can units be delivered and set up?
+
 •	Who handles permits, and what site preparation is required?
+
 •	What are the minimum and maximum rental periods?
+
 •	How are maintenance and repairs handled during the rental?
 
 **Getting Started**
