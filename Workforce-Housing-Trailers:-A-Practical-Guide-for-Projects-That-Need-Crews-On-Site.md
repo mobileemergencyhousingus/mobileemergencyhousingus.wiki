@@ -32,19 +32,19 @@ In each case, the goal is the same: provide safe, comfortable accommodation clos
 
 Workforce trailers come in a range of configurations, and choosing the right one depends on crew size and privacy needs. [**Mobile Emergency Housing Corp**](https://mobileemergencyhousing.com/), which provides temporary housing nationwide, lists several workforce options on its website:
 
-* ** Five-Suite Units**
+* **Five-Suite Units**
 
 Each of the five suites includes a twin XL bed, a private bathroom, a shower and a water heater. This layout suits crews where privacy matters, such as supervisors or longer assignments.
 
-* ** Ten-Room Bunk Trailers**
+* **Ten-Room Bunk Trailers**
 
 Bunk-style layouts make efficient use of space for larger crews.
 
-* ** Twelve-Person Sleepers**
+* **Twelve-Person Sleepers**
 
 The company describes an 11 by 36-foot unit with two bunkrooms and a central restroom.
 
-* ** Sixteen-Bunk Units**
+* **Sixteen-Bunk Units**
 
 A 40 foot by 8 foot 4-inch unit with sixteen bunks and central restrooms, designed for maximum capacity.
 
